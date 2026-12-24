@@ -5,21 +5,21 @@
 class Cctop < Formula
   desc "Live top-style monitor for Claude Code sessions"
   homepage "https://github.com/stefanprodan/cctop"
-  version "0.9.1"
+  version "0.9.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.1/cctop_darwin_amd64.tar.gz"
-      sha256 "2d9773bc86efe140a96e4ae8f92ffdc82d1581a173b7fc236924383124ee07d2"
+      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.2/cctop_darwin_amd64.tar.gz"
+      sha256 "ab740dea97d09163b1253366802436d72bf503ecb6207c1c919dd43d8e8b9e39"
 
       define_method(:install) do
         bin.install "cctop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.1/cctop_darwin_arm64.tar.gz"
-      sha256 "61d5eee7afa86fb107d07e9996d543d3699e30523d2c4d30b250b40b6fc23cb5"
+      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.2/cctop_darwin_arm64.tar.gz"
+      sha256 "afc60ea57b01fb15ede47aeac0ea8e28e499809c11c9ce9e818b0f5f1bcdf88d"
 
       define_method(:install) do
         bin.install "cctop"
@@ -29,16 +29,16 @@ class Cctop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.1/cctop_linux_amd64.tar.gz"
-      sha256 "8c88847c90a31627b2a3c0d858ae0e9ab65481b5b7ffa2eb84b4a302eb24447a"
+      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.2/cctop_linux_amd64.tar.gz"
+      sha256 "e9f106efbb7756d173251f1ceaf95e7d1983a01c2ec66c9e798b6b7541c8328f"
 
       define_method(:install) do
         bin.install "cctop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.1/cctop_linux_arm64.tar.gz"
-      sha256 "608cd1f2c3f39db15714177beee2668015c7ed086ca98feed4e3eb2377421fbe"
+      url "https://github.com/stefanprodan/cctop/releases/download/v0.9.2/cctop_linux_arm64.tar.gz"
+      sha256 "07ad142837063af23699b44a2881d8487d2338dc1051cc01efad9edf44c288fc"
 
       define_method(:install) do
         bin.install "cctop"
